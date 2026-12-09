@@ -160,7 +160,7 @@ o sistema, ele aplica, com backup e botão de reverter.
   <tr>
     <td width="50%" valign="top">
       <img alt="Processos somados por app, com memória, swap, CPU e gravação no disco" src="https://github.com/olhy-services/.github/raw/main/profile/assets/folego-processos.png">
-      <b>Processos por app.</b> Todas as abas do navegador e todos os processos de um agente somados num app só, com memória, swap, CPU e quanto cada um grava no SSD.
+      <b>Processos por app.</b> Com o ícone de cada app. Todas as abas do navegador e todos os processos de um agente somados num app só, com memória, swap, CPU e quanto cada um grava no SSD.
     </td>
     <td width="50%" valign="top">
       <img alt="Memória e swap por dispositivo, com a compressão real da zram" src="https://github.com/olhy-services/.github/raw/main/profile/assets/folego-memoria.png">
